@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Demo"
+  short_description: "Build offline file:// HTML UI/UX demos under ~/artifacts/"
+  default_prompt: "Use $html-demo to create an interactive single-file HTML demo under ~/artifacts/."
